@@ -1,0 +1,3 @@
+/workspace/build-linux/CMakeFiles/router.dir
+/workspace/build-linux/CMakeFiles/edit_cache.dir
+/workspace/build-linux/CMakeFiles/rebuild_cache.dir
